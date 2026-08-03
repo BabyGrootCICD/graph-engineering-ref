@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "Preserve",
+    "moduleDetection": "force",
+    "moduleResolution": "bundler",
+    "baseUrl": ".",
+    "paths": {
+      "@deerwork-ai/deer-workflow": ["./src/index.ts"],
+      "@deerwork-ai/deer-workflow/*": ["./src/*/index.ts"]
+    },
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "types": ["bun"],
+    "strict": true,
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true
+  },
+  "include": ["examples/**/*.ts", "src/**/*.ts", "tests/**/*.ts"]
+}
